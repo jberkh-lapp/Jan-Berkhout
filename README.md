@@ -1,5 +1,5 @@
 # Jan-Berkhout
-# About me
+## About me
 * 👋 Hi, I’m a curious developer just getting started with GitHub
 * 🌱 Currently learning: Python, Git, and basic web development
 * 💡 Interests: building small tools, automating tasks, and exploring open source
@@ -20,3 +20,21 @@ inp <- res$inpf %>% filter(
   AFRLT != 0
 )
 ```
+
+## Nice table! 
+
+| Rank | THING-TO-RANK |
+|-----:|---------------|
+|     1|               |
+|     2|               |
+|     3|               |
+
+## Quote
+---
+> If we pull together and commit ourselves, then we can push through anything.
+
+— Mona the Octocat
+
+## More about me 
+This section is used as an example to illustrate the use of comments (that are not shown in the output).
+<!-- TO DO: add more details about me later -->
